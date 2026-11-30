@@ -3,6 +3,23 @@
     <channel>
         <title>DrHelix</title>
         <item>
+            <title>1.0.17</title>
+            <pubDate>Mon, 30 Nov 2026 15:24:18 +0100</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# DrHelix 1.0.17 (build 25)
+
+- Manage Indexes: copy a site's indexes and paste them into another site. Paste also accepts the indexes from a `query.yaml` copied elsewhere. A pasted index whose name or output path is already in use gets a suggested name and path to review before you save.
+- Manage Site: a `markup` content source can't be saved with a Source Bus URL. A `sourcebus` content source no longer needs a URL; if you enter one, it must be the site's own Source Bus URL.
+- Manage Site: a content overlay is always a `markup` source and needs a full URL to save.
+- Update the user help.
+
+This is an early-preview app. Use care with production systems.
+]]></description>
+            <enclosure url="https://github.com/cloudadoption/dr-helix/releases/download/v1.0.17-build25/DrHelix-1.0.17-build25.zip" length="8493041" type="application/octet-stream" sparkle:edSignature="Vdjs2nOIXeBTde0GDMk66GMIwiNUEU9EyDM+/0dfpLe/mVO5+iizDqlcPkD7ql14Vlr5cwYes1/G67ficsPiCA=="/>
+        </item>
+        <item>
             <title>1.0.16</title>
             <pubDate>Mon, 23 Nov 2026 15:45:05 -0600</pubDate>
             <sparkle:version>24</sparkle:version>
