@@ -3,6 +3,22 @@
     <channel>
         <title>DrHelix</title>
         <item>
+            <title>1.0.19</title>
+            <pubDate>Wed, 02 Dec 2026 17:04:24 +0100</pubDate>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>1.0.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# DrHelix 1.0.19 (build 27)
+
+- A little December cheer: a Santa hat on the landing-screen logo and gentle falling snow.
+- Seasonal decorations appear only during December, using your local date.
+- Snowfall respects Reduce Motion, pauses while the app is inactive, and stays behind the landing-screen content without blocking clicks.
+
+This is an early-preview app. Use care with production systems.
+]]></description>
+            <enclosure url="https://github.com/cloudadoption/dr-helix/releases/download/v1.0.19-build27/DrHelix-1.0.19-build27.zip" length="8567132" type="application/octet-stream" sparkle:edSignature="kmyf3prZoX2Z9gR8gDX0jBM1jsVY8kE6SlOOiFPd4QieawhnZ6jNuXAStdOGglgmoGu+0MCz83FJWlZ5WqNtAg=="/>
+        </item>
+        <item>
             <title>1.0.18</title>
             <pubDate>Wed, 02 Dec 2026 16:03:58 +0100</pubDate>
             <sparkle:version>26</sparkle:version>
