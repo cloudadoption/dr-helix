@@ -3,6 +3,24 @@
     <channel>
         <title>DrHelix</title>
         <item>
+            <title>1.0.18</title>
+            <pubDate>Wed, 02 Dec 2026 16:03:58 +0100</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.0.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# DrHelix 1.0.18 (build 26)
+
+- Manage Site: configure CloudFront cache-tag invalidation when it is enabled on your distribution.
+- Manage Sitemaps: set a separate origin for each language.
+- Snapshots: use the AEM API to list, create, publish, and delete snapshots. Check the live site after publishing; the API may not report every result.
+- Site configuration screens now use the AEM API.
+- Keep the sidebar above the status bar when scrolling.
+
+This is an early-preview app. Use care with production systems.
+]]></description>
+            <enclosure url="https://github.com/cloudadoption/dr-helix/releases/download/v1.0.18-build26/DrHelix-1.0.18-build26.zip" length="8550986" type="application/octet-stream" sparkle:edSignature="VCsxd0BeV9TgZ/DwrBDp00YToKLP/iFIrL62pQA3397VdH7Ljy1qTcKbmoiszQE+qt4QdDCZh7XR3oFGp1uiCQ=="/>
+        </item>
+        <item>
             <title>1.0.17</title>
             <pubDate>Mon, 30 Nov 2026 15:24:18 +0100</pubDate>
             <sparkle:version>25</sparkle:version>
